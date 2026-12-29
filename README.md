@@ -2,7 +2,7 @@
 
 **Tableau de bord décisionnel interactif conçu sous Power BI pour piloter la performance commerciale sur l'année 2023, suivre l'évolution du chiffre d'affaires et analyser le taux d'annulation par produit et région.**
 
-👉 **[📄 Consulter le rapport complet (PDF)](./rapport_ventes_hjkpJb.pdf)**  
+👉 **[📄 Consulter le rapport complet (PDF)](https://github.com/Ramuo224/Analyse-Ventes-PowerBI/blob/main/rapport_ventes.pdf)**  
 📂 **[Télécharger le fichier source Power BI (.pbix)](./rapport_ventes.pbix)**
 
 ---
