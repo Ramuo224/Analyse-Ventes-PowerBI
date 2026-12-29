@@ -46,4 +46,6 @@ Le rapport intègre un **menu de navigation latéral personnalisé (via Signets 
 ---
 
 © 2026 Oumar Keïta ([Ramuo224](https://github.com)) — Tous droits réservés.
+Guide: Monsieur Sébastien Daviot
+
 
